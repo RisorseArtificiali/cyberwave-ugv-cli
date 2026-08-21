@@ -1,5 +1,7 @@
 # cyberwave-ugv-cli
 
+[![Cyberwave Physical AI](https://raw.githubusercontent.com/cyberwave-os/.github/main/assets/brand/cyberwave-physical-ai-badge.svg)](https://cyberwave.com)
+
 A command-line interface for remote-controlling robots via the [Cyberwave](https://cyberwave.com) Python SDK.
 
 Control joint positions, movement, camera capture, and more — from your terminal. Works with any robot supported by the Cyberwave platform (UGV Beast, Unitree Go2, SO101 arms, etc.).
